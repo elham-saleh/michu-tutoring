@@ -1,0 +1,32 @@
+.site-header{
+  display: flex;
+  background: #1F2937;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 8%;
+}
+
+
+.hero-text{
+  flex: 1;
+}
+
+.hero-btns{
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.session-preview-card{
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 340px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0,  0, 0.08);
+}
