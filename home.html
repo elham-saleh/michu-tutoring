@@ -4,59 +4,152 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="img/michu-icon.svg" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
   <title>Michu Tutoring</title>
   
 </head>
 <body>
-  <header>
-    <img src="img/michu-icon.svg" alt="Michu Tutoring Logo" width="50" height="50">
-    <h1>Michu Tutoring</h1>
-    <p> From The Comfort Of Your Home. </p>
-    <hr>
-    <nav>
-      <a href="home.html" target="_self">Home</a>
-      <a href="pages/tutors.html" target="_self">Tutors</a>
-      <a href="pages/contact.html" target="_self">Contact</a>
+
+  <!--  Header & Navigation Bar -->
+
+  <header class="site-header">
+
+    <nav class="nav">
+      <img src="img/michu-icon.svg" alt="Michu Tutoring Logo" width="50" height="50">
+      <a href="index.html" class="logo">Michu Tutoring</a>
+
+      <ul>
+       <li> <a href="tutors.html" target="_self">Find Tutors</a></li>
+       <li><a href="#how-it-works">How It Works</a></li>
+       <li><a href="#safety">Safety</a></li>
+      </ul>
+
+      <a href="signup.html" class="btn btn-primary">Sign up</a>
     </nav>
     <hr>
   </header>
+
+  <!--  Content of this page -->
+
   <main>
     <section class="hero">
-      <div>
-        <p>Safe, convenient online tutoring connecting students and tutors across Ethiopia from home.</p>
+      <div class="hero-text">
+        <h1>Safe, convenient online tutoring connecting students and tutors across Ethiopia from home.</h1>
+        <p>Earn money between classes OR get aademic help 👉 100% online <br>
+        ZERO in-person meetups, ZERO risk! </p>
+        
+        <div class="hero-btns">
+          <a href="tutors.html" class="btn btn-primary">Find a Tutor</a>
+          <a href="signup.html" class="btn btn-outline">Become a Tutor</a>
+        </div>
       </div>
 
-      <div>
-        <h2>Why Online Tutoring Matters</h2>
-      <p>Students and tutors in Ethiopia connect online for live lessons without commuting risks or safety concerns for families and educators.</p>
-      <img src="img/michu-icon.svg" alt="Michu Tutoring online learning logo" width="80" height="80">
+      <div class="hero-visual">
+        <div class="session-preview-card">
+          <span class="session-live">• Live Verified Session</span>
+          <h3>Calculus IT</h3>
+          <p>Tutor: Maya • CS, Junior</p>
+          <p class="private-note">🔒 Location &amp; phone number</p>
+        </div>
       </div>
 
-      <div>
-        <h2>How It Works</h2>
-        <ol>
-          <li>Students or parents submit a request for an online tutor.</li>
-          <li>We match the student with a verified online tutor.</li>
-          <li>Students attend scheduled online sessions from home.</li>
-        </ol>
-      <h2>How to Get Started</h2>
-      <ol>
-        <li>Choose your subject and grade or curriculum level.</li>
-        <li>Match with a verified online tutor.</li>
-        <li>Attend scheduled online sessions from home.</li>
-      </ol>
-    </div>
+    </section>
 
-  </section>
+    <section class="trust-strip">
+      <span>✔️ Verified College Emails</span>
+      <span>✔️ 100% In-Platform Video</span>
+      <span>✔️ Private Contact Info</span>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+      <h2>How It Works</h2>
+
+      <div class="steps-grid">
+
+        <article class="step-card">
+          <span class="step-num">01</span>
+          <h3>Verify</h3>
+          <p>Sign up using your student email so only verified college peers can join</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-num">02</span>
+          <h3>Match &amp; Book</h3>
+          <p>Browse tutors by subject, rate, and schedule, then book a slot in one click.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-num">03</span>
+          <h3>Meet Safely</h3>
+          <p>Join our built-in video room. No phone numbers or addresses are ever shared.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="roles-section">
+      <h2>Built for  Both Sides</h2>
+
+      <div class="roles-grid">
+        <div class="roles-grid tutor-card">
+          <h3>For Tutors (Side Hustle)</h3>
+          <ul>
+            <li>Set your own schedule between classes</li>
+            <li>Earn safely from your dorm or home</li>
+            <li>Never meet strangers alone</li>
+          </ul>
+
+          <a href="signup.html" class="btn btn-primary">Start Earning →</a>
+        </div>
+
+        <div class="roles-grid tutee-card">
+          <h3>For Tutees (Academic Help)</h3>
+          <ul>
+            <li>Affordable peer-to-peer rates</li>
+            <li>Verified feloow college students</li>
+            <li>Easy, stress-free online booking</li>
+          </ul>
+
+          <a href="tutors.html" class="btn btn-outline">Browse Tutors →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="safety-banner">
+      <h2>Your Safety Comes First</h2>
+      <p>Your personal address, phone number, and location stay completely hiden from start to finish.</p>
+    </section>
+
   </main>
-  <footer>
-    <hr>
-    <p>Email: <a href="mailto:lalumi1o6e@gmail.com">lalumi1o6e@gmail.com</a></p>
-    <br>
-    <p>Phone: <a href="tel:+251967336252">+251 96733 6252</a></p>
-    <br> 
-    <p>&copy; 2026 Michu Tutoring. All rights reserved.</p>
-</footer>
-</body>
+  
+  <footer class="footer-site">
+    <p>&copy; 2026 Michu Tutoring. For verified college students only.</p>
+    <div class="footer-links">
+      <a href="#">Safety Guidlines</a>
+      <a href="#">Support</a>
+    </div>
+  
+    <p>Email: <a href="mailto:lalumi1o6e@gmail.com">lalumi1o6e@gmail.com</a> <br>
+    Phone: <a href="tel:+251967336252">+251 96733 6252</a></p> 
+  </footer>
 
+</body>
 </html>
+
+<!-- REMOVED -->
+
+      <!-- <h2>Why Online Tutoring Matters</h2>
+      <p>Students and tutors in Ethiopia connect online for live lessons without commuting risks or safety concerns for families and educators.</p>
+      <img src="img/michu-icon.svg" alt="Michu Tutoring online learning logo" width="80" height="80"> -->
+
+      <!-- <h2>How It Works</h2>
+            <ol>
+              <li>Students or parents submit a request for an online tutor.</li>
+              <li>We match the student with a verified online tutor.</li>
+              <li>Students attend scheduled online sessions from home.</li>
+            </ol>
+          <h2>How to Get Started</h2>
+          <ol>
+            <li>Choose your subject and grade or curriculum level.</li>
+            <li>Match with a verified online tutor.</li>
+            <li>Attend scheduled online sessions from home.</li>
+          </ol> -->
