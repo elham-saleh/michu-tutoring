@@ -1,32 +1,342 @@
-.site-header{
-  display: flex;
-  background: #1F2937;
+@import url('https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Exile&family=Zeyada&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Exile&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Zeyada&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.hero {
+:root {
+  --base: #f8fafc;
+  --hover: #031412;
+  --primary: #0b4f49;
+  --secondary: #0faea0;
+  --accent: #f81e30;
+  --tag: #F2EA1E;
+  --gradient: linear-gradient(40deg, var(--primary) 40%, var(--accent));
+  --gradientFaded: linear-gradient(40deg, rgba(11, 79, 73, 0.8) 40%, rgba(248, 30, 48, 0.8));
+  --main-font: "Averia Serif Libre", serif;
+  --text-font: "Source Serif 4", serif;
+}
+
+
+/* ====================
+          Buttons 
+  ===================== */
+.btn {
+  text-decoration: none;
+  border-radius: 8px;
+  margin: 5px auto;
+}
+
+.btn-primary {
+  background: var(--accent);
+  font-size: 18px;
+  font-weight: 530;
+  color:#ffffff;
+  padding: 10px 19px;
+  box-shadow: 5px 12px 10px rgb(2, 31, 28);
+  border-bottom: 2px solid rgb(10, 216, 196);
+}
+
+.btn-primary:is(:hover, :focus) {
+  box-shadow: 5px 3px 1px rgb(2, 31, 28);
+  border-width: 0 0 3px 3px; 
+  border-style: solid;
+  border-color: rgb(10, 216, 196);
+}
+
+.btn-outline {
+  background: var(--base);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--primary);
+  padding: 10px 19px;
+  box-shadow: 5px 12px 10px rgb(2, 31, 28);
+  border: 2px solid var(--primary);
+}
+
+.btn-outline:is(:hover, :focus) {
+  box-shadow: 5px 3px 1px rgb(2, 31, 28);
+  border-width: 0 0 4px 4px; 
+  border-style: solid;
+  border-color: var(--secondary);
+  color: var(--primary);
+}
+
+
+
+/* ====================
+          Body 
+  ===================== */
+
+body {
+  background: var(--base);
+  font-family: var(--text-font);
+  flex-wrap: wrap;
+}
+
+.trust-strip, .roles-section, .how-it-works {
+  margin: 2% 5%;
+  padding: 3% 6%;
+}
+
+/* === Header === */
+
+.site-header{
+  align-items: center;
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  background: white;
+  box-shadow: 5px 4px 10px rgba(0, 0, 0, 0.6);
+  max-width: 100%;
+}
+
+.inner-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  justify-content: space-between;
+  position: relative;
+  padding: 20px;
+}
+
+.logo {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 40px;
-  padding: 60px 8%;
+  text-decoration: none;
+  text-transform: capitalize;
+  font-family: var(--main-font);
+  font-size: 30px;
+  color: var(--primary);
+  left: -30px;
+}
+
+.logo:hover, .logo:focus {
+  text-decoration: underline;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.nav-ul{
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  text-decoration: none;
+}
+
+.nav-ul a {
+  display: inline-block;
+  justify-content: space-around;
+  text-decoration: none;
+  display: inline-block;
+  margin: 20px;
+  color: var(--primary);
+  font-family: var(--text-font);
+  font-weight: 500;
+}
+
+.nav-ul a:is(:hover, :focus-visible) {
+  background-color: var(--primary);
+  color: white;
+  border-radius: 5px;
 }
 
 
+/* === Hero === */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--gradientFaded);
+  gap: 100px;
+  color: white;
+  padding: 60px 8%;
+  margin-bottom: 60px;
+}
+
 .hero-text{
   flex: 1;
+  font-family: var(--text-font);
+  margin: auto;
 }
 
 .hero-btns{
   display: flex;
-  gap: 12px;
-  margin-top: 24px;
+  flex-wrap: wrap;
+  margin-top: 30px;
 }
 
-.session-preview-card{
+.session-preview-card {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  color: var(--primary);
+  font-family: var(--text-font);
   background: white;
   padding: 24px;
   border-radius: 12px;
   max-width: 340px;
   width: 100%;
-  box-shadow: 0 10px 25px rgba(0, 0,  0, 0.08);
+  box-shadow: 5PX 10px 5px rgba(0, 0,  0, 0.8);
+}
+
+/* === Trust Strip === */
+
+.trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+  max-width: 100%;
+  margin: 40px;
+  padding: 10px 50px;
+  box-shadow: -5px 10px 20px rgba(0, 0,  0, 0.8);
+  border-radius: 10px;
+  background-size: cover;
+}
+
+/* === How It Works === */
+
+.how-it-works {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  margin: 40px auto;
+  margin-top: 80px;
+  display: flex;
+}
+
+.how-it-works h2::before {
+  content: " ";
+  display: block;
+  background-color: var(--hover);
+  flex: 1;
+  height: 1px;
+  margin-bottom: 50px;
+}
+
+.how-it-works h2 {
+  text-align: center;
+  font-family: var(--main-font);
+  font-size: 40px;
+  font-weight: 900;
+  margin: 30px;
+}
+
+.steps-grid {
+  display: flex;
+  flex-direction: row;
+  margin: auto;
+}
+
+.step-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 5px;
+  padding: 30px 10px;
+  box-shadow: 1px 10px 20px rgba(0, 0,  0, 0.8);
+  border-radius: 5px;
+}
+
+.step-card:hover, .step-card:focus-visible {
+  box-shadow: 1px 10px 5px rgba(0, 0,  0, 0.8);
+  background-color: color-mix(in srgb, var(--secondary) 10%, transparent);
+}
+
+.step-num {
+  background-color: var(--tag);
+  margin-bottom: 20px;
+  padding: 2px;
+  position: absolute;
+  top: 0;
+  left: 7px;
+}
+
+/* === Build for Both Sides === */
+
+.roles-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.roles-section h2 {
+  text-align: center;
+  font-family: var(--main-font);
+  font-size: 40px;
+  font-weight: 900;
+  margin: 30px;
+}
+
+.roles-section h2::before {
+  content: " ";
+  display: block;
+  background-color: var(--hover);
+  flex: 1;
+  height: 1px;
+  margin-bottom: 10%;
+}
+
+.roles-grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 10px;
+}
+
+.roles-grid h3{
+  margin: 10px;
+}
+
+.tutor-card h3::after {
+  content: "";
+  display: block;
+  flex: 1;
+  height: 5px;
+  background-color: var(--accent);
+  border-top-left-radius: 10px;
+}
+
+.tutee-card h3::after {
+  content: "";
+  display: block;
+  flex: 1;
+  height: 5px;
+  background-color: var(--hover);
+  border-top-left-radius: 10px;
+}
+
+.roles-grid ul{
+  margin: 15px;
+}
+
+
+/* === Your Safety === */
+
+.safety-banner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-radius: 10px;
+  background-color: whitesmoke;
+  box-shadow: 4px 5px 10px #0faea0;
+  margin: 2% 5%;
+  padding: 3% 9%;
+}
+
+.safety-banner h2{
+  font-family: var(--main-font);
+}
+
+.safety-banner p {
+
 }
