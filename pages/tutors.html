@@ -4,16 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="../img/michu-icon.svg" type="image/x-icon">
+  <link rel="stylesheet" href="../style.css">
   <title>Tutors</title>
 </head>
 <body>
-  <header>
-    <h1>Tutors &amp; Session Schedule</h1>
-    <nav>
-      <a href="../home.html" target="_self">Home</a>
-      <a href="../pages/contact.html" target="_self">Contact</a>
+  <!--  Header & Navigation Bar -->
+  <header class="site-header">
+    <div class="inner-header">
+    <a class="logo" href="../home.html">
+        <figure>
+          <img src="../img/MichuLogo.png" alt="Michu Tutoring Logo" width="50" height="50">
+        </figure>
+      michu tutoring
+    </a>
+        
+    <nav class="nav">
+      <ul class="nav-ul">
+       <li> <a href="../home.html" target="_self">Home</a></li>
+       <li> <a href="#" target="_self">Find Tutors</a></li>
+       <li><a href="contact.html">Contact Us</a></li>
+       <li></li>
+      </ul>
+
+    <a href="signup.html" class="btn btn-primary">Sign up</a>
+
+    <a href="login.html" class="btn btn-outline">LogIn</a>
     </nav>
-    <hr>
+
+  </div>
   </header>
 
   <main>
@@ -64,8 +82,31 @@
   </main>
 
   <footer>
-   <hr>
-   <p>&copy; 2026 Michu Tutoring. All rights reserved.</p>
+    <div class="inner-footer">
+
+    <div class="contact">
+      <p>Email: <a href="mailto:lalumi1o6e@gmail.com">lalumi1o6e@gmail.com</a> <br>
+      Phone: <a href="tel:+251967336252">+251 96733 6252</a></p>
+    </div>
+
+    <div class="actions">
+      <a href="#">Find A Tutor</a>
+      <a href="#">Become A Tutor</a>
+      <a href="#">Safety Guidlines</a>
+      <a href="#">Support</a>
+    </div>
+
+    <!-- <div class="form">
+      <form action="">
+        <label for="firstName">First Name</label>
+        <input type="text" name="firstName" id="firstName"></textarea>
+      </form>
+    </div> -->
+
+    </div>
+
+    <p class="copyright">&copy; 2026 Michu Tutoring. <span>For verified college students only.</span></p>
+
   </footer>
 </body>
 </html>
