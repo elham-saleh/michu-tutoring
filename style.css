@@ -123,6 +123,7 @@ body {
 .nav {
   display: flex;
   flex-wrap: wrap;
+  gap: 6px;
 }
 
 .nav-ul{
@@ -149,7 +150,81 @@ body {
   border-radius: 5px;
 }
 
+/*==========================
+           Footer
+  ==========================*/
 
+  footer {
+    display: block;
+    max-width: 100%;
+    color: white;
+    padding: 30px;
+    margin-top: 10%;
+    background: var(--gradient);
+  }
+
+.inner-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12%;
+  justify-content: start;
+  padding: 3%;
+  font-family: var(--text-font);
+}
+
+.inner-footer a {
+  display: inline-block;
+  text-decoration: none;
+  color: wheat;
+}
+
+.contact::before {
+  content: "Activities";
+  color: wheat;
+  text-decoration: underline;
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 3px;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact a:hover, .contact a:focus{
+  text-decoration: underline;
+}
+
+.actions::before {
+  content: "Actions";
+  color: wheat;
+  text-decoration: underline;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.actions a:hover, .actions a:focus{
+  text-decoration: underline;
+}
+
+.actions a {
+  margin: 3px;
+  color: white;
+}
+
+.copyright {
+  margin-top: 30px;
+}
+
+/* =====================================================
+                      HOME
+                      PAGE
+   =====================================================*/
 /* === Hero === */
 .hero {
   display: flex;
@@ -326,10 +401,11 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
+  color: var(--hover);
+  border: 1px solid var(--secondary);
   border-radius: 10px;
-  background-color: whitesmoke;
-  box-shadow: 4px 5px 10px #0faea0;
-  margin: 2% 5%;
+  box-shadow: 10px 10px 10px #0faea0;
+  margin: 7% 5%;
   padding: 3% 9%;
 }
 
@@ -338,5 +414,88 @@ body {
 }
 
 .safety-banner p {
+  font-size: larger;
+  position: relative;
+  left: 10%;
+}
 
+/* =====================================================
+                     TUTORS
+                      PAGE
+   =====================================================*/
+
+
+
+
+   /* =====================================================
+                     CONTACT
+                      PAGE
+   =====================================================*/
+
+.contact-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: 10%;
+  padding: 5%;
+  margin: 10px;
+  border: 1px solid var(--hover);
+}
+
+.contact-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+
+.contact-left {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  max-width: 100%;
+}
+
+.contact-left h2 {
+  font-family: var(--main-font);
+  font-size: 50px;
+}
+
+.contact-left p {
+  font-family: var(--text-font);
+  line-height: 3;
+}
+
+.contact-left ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  justify-content: space-between;
+}
+
+.contact-left li {
+  display: block;
+  flex-wrap: wrap;
+}
+
+.contact-left a {
+  display: inline-block;
+  flex-wrap: wrap;
+  text-decoration: none;
+  justify-content: space-between;
+  padding: 8px;
+  color: white;
+  background-color: #0b4f49;
+  border-radius: 10px;
+  box-shadow: 2px 5px 8px var(--accent);
+}
+
+.contact-left a:is(:hover, :focus) {
+  background-color: #0faea0;
+  box-shadow: 2px 5px 3px var(--accent);
 }
