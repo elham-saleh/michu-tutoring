@@ -424,8 +424,83 @@ body {
                       PAGE
    =====================================================*/
 
+.upper-main {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 100%;
+  margin: 3% auto;
+  align-items: center;
+  justify-content: space-around;
+}
 
+.subjects-outerbox {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
 
+.subjects-box {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  flex: 1;
+  gap: 7px;
+}
+
+.subjects-box ul {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.subjects-box li {
+  display: inline-block;
+  padding: 10px;
+  margin: 2px auto;
+  font-family: var(--text-font);
+  border-radius: 10px;
+  box-shadow: 2px 4px 4px var(--hover);
+}
+
+.tutor-rates {
+  flex-wrap: wrap;
+}
+
+table {
+  border-radius: 5px;
+  border-collapse: collapse;
+}
+
+tr:nth-child(even) {
+  background-color: wheat;
+}
+
+thead {
+  color: var(--base);
+  background-color: #031412;
+}
+
+th, td {
+  padding: 10px;
+}
+
+.tutors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 20px 40px;
+  justify-content: space-around;
+  max-width: 100%;
+}
+
+.tutors-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 3px 4px 3px var(--hover);
+}
 
    /* =====================================================
                      CONTACT
